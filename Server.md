@@ -6,7 +6,7 @@ You can use associations for error classes. Order is important!
 import JayRPC from 'jayrpc';
 
 let server = JayRPC.Server('0.0.0.0', 8080, {
-    rpcVersion: '2.0',
+    rpcVersion: '2.0', // 2.0 is value by default
     errorClassToErrorCode: [
         [Error, ERRORS.INTERNAL_ERROR],
     ],
