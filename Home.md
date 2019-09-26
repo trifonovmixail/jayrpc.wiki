@@ -3,6 +3,12 @@
 * nodejs
 * npm
 
+## Installation
+
+```bash
+npm install jayrpc
+```
+
 ## Table of content
 
 * [Server](https://github.com/trifonovmixail/jayrpc/wiki/Server)
