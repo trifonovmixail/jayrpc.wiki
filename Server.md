@@ -1,5 +1,3 @@
-# Server
-
 ## Create
 
 You can use associations for error classes. Order is important!
