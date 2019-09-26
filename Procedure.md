@@ -61,8 +61,9 @@ import JayRPC from 'jayrpc';
 
 class MyProcudeure extends JayRPC.Procedure {
     asyc call() {
+        // this.params {id: 1, created: 2, updated: 3, ...};
         this.cleanParams(['id', 'created', 'updated']);
-        // do something
+        // this.params is {...}
     }
 }
 ```
