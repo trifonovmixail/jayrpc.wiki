@@ -25,7 +25,7 @@ class MyMiddleware extends JayRPC.Middleware {
 }
 ```
 
-# Before call
+## Before call
 
 It callback will called before call procedure. If request has many batches then before request called every time.
 
@@ -38,7 +38,7 @@ class MyMiddleware extends JayRPC.Middleware {
 }
 ```
 
-# After call
+## After call
 
 It callback will called after call procedure. Call rules like before call callback.
 
