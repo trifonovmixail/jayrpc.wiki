@@ -49,3 +49,20 @@ class MyProcudeure extends JayRPC.Procedure {
     }
 }
 ```
+
+
+## Clean params
+
+Yu can clean params object if it need.
+
+```javascript
+import JayRPC from 'jayrpc';
+
+
+class MyProcudeure extends JayRPC.Procedure {
+    asyc call() {
+        this.cleanParams(['id', 'created', 'updated']);
+        // do something
+    }
+}
+```
